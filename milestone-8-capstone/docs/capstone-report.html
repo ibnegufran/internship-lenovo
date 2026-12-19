@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SDG4_StudyBridge_AnsariAbdulRaheman</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 15mm;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #111827;
+      line-height: 1.5;
+      font-size: 10pt;
+    }
+    .cover-banner {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 22px 24px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+    }
+    .sdg-pill {
+      display: inline-block;
+      background: #2563eb;
+      color: #ffffff;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 8.5pt;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .cover-banner h1 {
+      font-size: 19pt;
+      margin: 0 0 6px 0;
+    }
+    .meta-line {
+      font-size: 9.5pt;
+      color: #cbd5e1;
+      margin: 0;
+    }
+    h2 {
+      font-size: 12.5pt;
+      color: #1e3a8a;
+      border-bottom: 1.5px solid #e2e8f0;
+      padding-bottom: 4px;
+      margin-top: 16px;
+      margin-bottom: 8px;
+      page-break-after: avoid;
+    }
+    p, li {
+      margin-bottom: 6px;
+    }
+    ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 9.5pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: left;
+    }
+    th {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+    .link-box {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin: 10px 0;
+      font-size: 10pt;
+    }
+    .shot-block {
+      margin: 12px 0;
+      page-break-inside: avoid;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px;
+      background: #f8fafc;
+    }
+    .shot-block img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      display: block;
+    }
+    .shot-block.mobile img {
+      max-width: 235px;
+      margin: 0 auto;
+    }
+    .caption {
+      font-size: 9pt;
+      color: #475569;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="cover-banner">
+    <span class="sdg-pill">UN SDG 4: Quality Education</span>
+    <h1>StudyBridge — Peer Study Notes &amp; Doubt Exchange Hub</h1>
+    <p class="meta-line">
+      <strong>Submitted by:</strong> Ansari Abdul Raheman Gufran Ahmed &nbsp;|&nbsp;
+      <strong>Program:</strong> Lenovo LEAP Full Stack Web Development (Milestone 8 Capstone)
+    </p>
+  </div>
+
+  <h2>1. Selected SDG and Reason for Selection</h2>
+  <p>
+    I picked <strong>UN Sustainable Development Goal 4: Quality Education</strong> because good learning shouldn't depend on whether someone can afford expensive courses or private tutoring. While going through web development modules myself, I noticed how much easier tough concepts become when another student shares plain-language notes or a quick debugging hint. Building a small open space where students help each other directly supports SDG 4's goal of accessible education.
+  </p>
+
+  <h2>2. Problem Statement</h2>
+  <p>
+    College students and self-taught developers often waste hours searching through long video playlists, scattered bookmarks, and group chats just to find a working code snippet or fix one small error. When beginners get stuck on basic things like CSS layout spacing, Express middleware, or React state updates, they rarely have an organized place to read short peer notes and ask quick questions without feeling intimidated. Without a simple shared hub, useful study notes stay trapped in individual folders and many learners drop off early.
+  </p>
+
+  <h2>3. Proposed Solution</h2>
+  <p>
+    <strong>StudyBridge</strong> is a lightweight full-stack web app built for students learning web development. Learners can browse and filter short study guides by topic, publish their own notes or code snippets, upvote resources that actually helped them, and post coding doubts for peers to answer. It also includes a quick study-hint button backed by a REST API so students can get an immediate starting clue while waiting for a classmate to reply.
+  </p>
+
+  <h2>4. Project Features</h2>
+  <ul>
+    <li><strong>Subject Filter &amp; Live Search:</strong> Students can filter notes across HTML &amp; CSS, JavaScript, Node &amp; Express, React, and MongoDB or type keywords to jump straight to relevant guides.</li>
+    <li><strong>Publish &amp; Upvote Study Notes:</strong> Any learner can add a title, resource type, and short summary. Helpful notes can be upvoted so the best explanations rise naturally.</li>
+    <li><strong>Peer Doubt Board:</strong> Users can post questions when stuck, and other students can type answers directly below open doubts to mark them as solved.</li>
+    <li><strong>Quick Study Hint API:</strong> Calls a backend <code>/api/ai-hint</code> endpoint (supporting Groq LLM with an offline subject fallback) to give beginners a practical debugging direction.</li>
+  </ul>
+
+  <h2>5. Technology Stack</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Layer</th>
+        <th>Technologies Used</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Frontend</td>
+        <td>HTML5, CSS3 (Grid, Flexbox, Responsive Cards), Vanilla JavaScript / React component structure (Milestones 1, 2, 4)</td>
+      </tr>
+      <tr>
+        <td>Backend</td>
+        <td>Node.js HTTP / Express REST APIs, Groq LLM integration pattern (Milestones 3, 5, 8)</td>
+      </tr>
+      <tr>
+        <td>Database &amp; Storage</td>
+        <td>Persistent JSON data store (<code>data/store.json</code>) + Mongoose schema design in Milestone 6</td>
+      </tr>
+      <tr>
+        <td>Deployment Config</td>
+        <td>Vercel (frontend) &amp; Render (backend) configuration files prepared in Milestone 7</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>6. Project Screenshots (Proof of Work)</h2>
+  <div class="shot-block">
+    <img src="screenshots/studybridge-desktop.png" alt="StudyBridge desktop interface" />
+    <p class="caption">
+      <strong>Figure 1 — Desktop View:</strong> Shows live resource counters (5 shared notes, 1 doubt solved), subject filter chips, note publishing form, and the peer doubt board with solved and open questions.
+    </p>
+  </div>
+
+  <div class="shot-block mobile">
+    <img src="screenshots/studybridge-mobile.png" alt="StudyBridge mobile responsive layout" />
+    <p class="caption">
+      <strong>Figure 2 — Mobile Responsive View:</strong> Layout automatically stacks into a single column on narrow screens so students can search notes and read cards comfortably on phones.
+    </p>
+  </div>
+
+  <h2>7. Open Source Repository &amp; Project Links</h2>
+  <div class="link-box">
+    <strong>GitHub / Google Drive Repository Link:</strong> [INSERT YOUR WORKING GITHUB OR GOOGLE DRIVE LINK HERE BEFORE FINAL UPLOAD]
+  </div>
+  <p>
+    The full internship workspace includes organized folders for all 8 milestones (<code>milestone-1-html-css</code> through <code>milestone-8-capstone</code>), setup instructions in each <code>README.md</code>, and runnable source code.
+  </p>
+
+  <h2>8. Future Scope &amp; Conclusion</h2>
+  <p>
+    Next steps for StudyBridge include adding student login accounts, file/PDF attachments for handwritten notes, and connecting directly to a live MongoDB Atlas cluster on Render with a Vercel frontend. Overall, building this capstone tied together everything I practiced from Milestone 1 to Milestone 8—starting from basic HTML/CSS cards all the way to APIs, persistence, AI hints, and deployment planning.
+  </p>
+</body>
+</html>

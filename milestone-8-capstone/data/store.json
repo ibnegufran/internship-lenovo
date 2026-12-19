@@ -1,0 +1,74 @@
+{
+  "resources": [
+    {
+      "id": "res-101",
+      "title": "CSS Box Model & Responsive Grid Cheatsheet",
+      "subject": "HTML & CSS",
+      "type": "Notes",
+      "summary": "Step-by-step breakdown of margin, border, padding, and auto-fit CSS Grid cards for mobile layouts.",
+      "author": "Ansari Abdul Raheman",
+      "upvotes": 14,
+      "createdAt": "2026-12-15T10:30:00.000Z"
+    },
+    {
+      "id": "res-102",
+      "title": "JavaScript Array Methods: map, filter, reduce",
+      "subject": "JavaScript",
+      "type": "Practice Guide",
+      "summary": "Real examples showing how to transform API JSON arrays without mutating original state.",
+      "author": "Amina Shaikh",
+      "upvotes": 19,
+      "createdAt": "2026-12-15T14:15:00.000Z"
+    },
+    {
+      "id": "res-103",
+      "title": "Express Router + MongoDB Schema Patterns",
+      "subject": "Node & Express",
+      "type": "Code Snippet",
+      "summary": "Clean folder structure for separating Mongoose models, controllers, and Express route handlers.",
+      "author": "Rohan Patel",
+      "upvotes": 11,
+      "createdAt": "2026-12-16T09:20:00.000Z"
+    },
+    {
+      "id": "res-104",
+      "title": "React State Lifting & Controlled Forms",
+      "subject": "React",
+      "type": "Notes",
+      "summary": "How to pass callbacks through props so parent components stay in sync with child inputs.",
+      "author": "Sneha Verma",
+      "upvotes": 16,
+      "createdAt": "2026-12-16T16:40:00.000Z"
+    },
+    {
+      "id": "res-105",
+      "title": "Deploying Full-Stack Apps on Vercel & Render",
+      "subject": "MongoDB",
+      "type": "Checklist",
+      "summary": "Environment variable setup for MongoDB Atlas URIs, CORS origins, and health-check routes.",
+      "author": "Ansari Abdul Raheman",
+      "upvotes": 9,
+      "createdAt": "2026-12-17T08:05:00.000Z"
+    }
+  ],
+  "doubts": [
+    {
+      "id": "dbt-201",
+      "subject": "React",
+      "question": "Why does React warn when list items are rendered without a unique key prop?",
+      "answer": "Keys let React match elements across re-renders so it only updates changed items instead of rebuilding the whole list.",
+      "resolved": true,
+      "askedBy": "Farhan K.",
+      "createdAt": "2026-12-16T11:00:00.000Z"
+    },
+    {
+      "id": "dbt-202",
+      "subject": "Node & Express",
+      "question": "What happens if express.json() middleware is missing before a POST route?",
+      "answer": "",
+      "resolved": false,
+      "askedBy": "Priya M.",
+      "createdAt": "2026-12-17T09:45:00.000Z"
+    }
+  ]
+}

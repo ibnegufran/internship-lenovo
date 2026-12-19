@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milestone 1 - HTML & CSS Foundations</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Web Development Study Notes</h1>
+    <nav>
+      <a href="index.html" class="active">Basics &amp; Tables</a>
+      <a href="cards.html">Responsive Cards</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card-box">
+      <h2>1. HTML Structure &amp; Image Styling</h2>
+      <p>
+        Semantic tags like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and
+        <code>&lt;section&gt;</code> keep a page organized and accessible. Below is an example
+        figure styled with CSS borders, rounded corners, and box-model spacing.
+      </p>
+      <figure class="media-preview">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+          alt="Laptop showing frontend code on a desk"
+        />
+        <figcaption>Responsive image using max-width: 100% and clean box-model padding.</figcaption>
+      </figure>
+    </section>
+
+    <section class="card-box">
+      <h2>2. CSS Box Model Demo</h2>
+      <div class="box-model-demo">
+        <div class="box-content">
+          Content Area (padding: 20px, border: 4px, margin: 16px)
+        </div>
+      </div>
+    </section>
+
+    <section class="card-box">
+      <h2>3. Styled HTML Table</h2>
+      <div class="table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Topic</th>
+              <th>Focus Area</th>
+              <th>Key CSS Property</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML Tags &amp; Attributes</td>
+              <td>Semantic layout, links, forms</td>
+              <td>display, margin</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Applying CSS in Tables</td>
+              <td>Readable rows and borders</td>
+              <td>border-collapse, nth-child</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Applying CSS in Images</td>
+              <td>Aspect ratio &amp; framing</td>
+              <td>object-fit, border-radius</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Responsive Cards</td>
+              <td>Multi-column grid layout</td>
+              <td>grid-template-columns</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

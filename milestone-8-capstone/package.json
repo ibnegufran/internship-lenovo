@@ -1,0 +1,9 @@
+{
+  "name": "studybridge-sdg4-capstone",
+  "version": "1.0.0",
+  "description": "StudyBridge - Open peer study notes and doubt exchange for SDG 4 (Quality Education)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

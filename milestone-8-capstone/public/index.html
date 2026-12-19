@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyBridge — SDG 4: Quality Education</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="sdg-badge">UN SDG 4 • Quality Education</span>
+        <h1>StudyBridge</h1>
+        <p class="subtitle">Open peer study notes, code snippets, and doubt-solving hub for learners</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-pill">
+          <strong id="stat-resources">0</strong>
+          <span>Shared Notes</span>
+        </div>
+        <div class="stat-pill">
+          <strong id="stat-resolved">0</strong>
+          <span>Doubts Solved</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Browse Open Study Resources</h2>
+        <input id="search-input" type="search" placeholder="Search notes or topics..." />
+      </div>
+
+      <div id="subject-filters" class="chip-row">
+        <button type="button" class="chip active" data-subject="All">All</button>
+        <button type="button" class="chip" data-subject="HTML & CSS">HTML &amp; CSS</button>
+        <button type="button" class="chip" data-subject="JavaScript">JavaScript</button>
+        <button type="button" class="chip" data-subject="Node & Express">Node &amp; Express</button>
+        <button type="button" class="chip" data-subject="React">React</button>
+        <button type="button" class="chip" data-subject="MongoDB">MongoDB</button>
+      </div>
+
+      <div id="resources-grid" class="resource-grid"></div>
+    </section>
+
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>Share a Study Note</h2>
+        <form id="resource-form" class="stack-form">
+          <input id="res-title" type="text" placeholder="Title (e.g., CSS Flexbox Guide)" required />
+          <div class="two-col">
+            <select id="res-subject">
+              <option value="HTML & CSS">HTML &amp; CSS</option>
+              <option value="JavaScript">JavaScript</option>
+              <option value="Node & Express">Node &amp; Express</option>
+              <option value="React">React</option>
+              <option value="MongoDB">MongoDB</option>
+            </select>
+            <select id="res-type">
+              <option value="Notes">Notes</option>
+              <option value="Code Snippet">Code Snippet</option>
+              <option value="Practice Guide">Practice Guide</option>
+              <option value="Checklist">Checklist</option>
+            </select>
+          </div>
+          <textarea id="res-summary" rows="3" placeholder="Short summary of what this helps with..." required></textarea>
+          <input id="res-author" type="text" placeholder="Your name" value="Ansari Abdul Raheman" />
+          <button type="submit" class="primary-btn">Publish Note</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Ask a Peer Doubt</h2>
+        <form id="doubt-form" class="stack-form">
+          <select id="doubt-subject">
+            <option value="JavaScript">JavaScript</option>
+            <option value="HTML & CSS">HTML &amp; CSS</option>
+            <option value="Node & Express">Node &amp; Express</option>
+            <option value="React">React</option>
+            <option value="MongoDB">MongoDB</option>
+          </select>
+          <textarea id="doubt-question" rows="2" placeholder="Where are you stuck?" required></textarea>
+          <div class="two-col">
+            <button type="submit" class="primary-btn">Post Doubt</button>
+            <button type="button" id="ai-hint-btn" class="secondary-btn">Get Quick Hint</button>
+          </div>
+        </form>
+        <div id="ai-hint-box" class="hint-box hidden"></div>
+        <div id="doubts-list" class="doubts-list"></div>
+      </section>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "milestone-5-node-rest-groq-llm",
+  "version": "1.0.0",
+  "description": "RESTful API with Groq LLM integration in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}
